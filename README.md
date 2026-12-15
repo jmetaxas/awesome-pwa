@@ -48,6 +48,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [bundle](https://bundle.js.org/): A quick and easy way to bundle, minify, and compress (gzip and brotli) your ts, js, jsx and npm projects all online, with the resulting file size.
 * [Calculator](https://calculator-app-tau.vercel.app/): A calculator app with theme switcher
 * [Calm Whisper](https://calmwhisper.com): Soothing ambient sounds for focus, sleep and relaxation
+* [Carb Tune Journal](https://joshuapopps.github.io/carb-tune-journal-pwa/): Automotive: Harley carb tuning journal: jetting, plug reads, ride notes. Offline-first, free, no account.
 * [Care Cards](https://carecards.io): Care Cards
 * [Cat Safe Foods](https://catsafefoods.com): Sharing food with your cat? Make sure it's safe first
 * [Chitchatter](https://chitchatter.im/): Secure peer-to-peer chat that is serverless, decentralized, and ephemeral
@@ -71,6 +72,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [emberclear](https://emberclear.io): Encrypted Chat. No History. No Logs.
 * [Emoji Log](https://emojilog.rosano.ca): Personal tracker
 * [Etch](https://etch.co): A Small team of Designers and Developers.
+* [Evo Diagnostic](https://joshuapopps.github.io/evo-diagnostic/): Automotive: Offline-first Evo-era Harley diagnostic reference. Guided trees, VIN decode, library-cited specs. Free, no account.
 * [Farmhand](https://www.farmhand.life/): A resource management game that puts a farm in your hand
 * [FarmOS](https://farmos.app/): Farm record keeping
 * [Fast Golf Scores](https://fastgolfscores.com): Fast Golf Scores.
@@ -101,6 +103,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Kommit](https://kommit.rosano.ca): Create flashcards and learn them with spaced-repetition.
 * [Launchlet](https://launchlet.dev): Customize any website with JavaScript or CSS.
 * [Let's Plant](https://letsplant.org/): Plant chooser.
+* [Library Reader](https://joshuapopps.github.io/library-reader-pwa/): Reference: Offline-first garage library reader with search and citations. Free, no account.
 * [Lofimusic.app](https://lofimusic.app/): Online radio Radio
 * [Lorem Ipsum](https://loremipsum.io): Lorem Ipsum generator.
 * [Math Riddles](https://mathriddles.netlify.app): Interesting Math Riddles.
@@ -150,6 +153,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Soundslice](https://www.soundslice.com): Create living sheet music.
 * [SplittyPie](https://splittypie.com): Easy expense splitting.
 * [Spotify](https://open.spotify.com/): Music streaming.
+* [Starve the Chain](https://joshuapopps.github.io/starve-the-chain-pwa/): Privacy: Free on-device PWA for guided opt-outs and TCPA evidence logging. No account, no server, no data sale.
 * [SvenPanel](https://svenpanel.de/): The Shrine - The Message Is Feierei Alda.
 * [SVGOMG](https://jakearchibald.github.io/svgomg/): SVGO's Missing GUI
 * [Swahili Dictionary](https://swahili-dictionary.com/): Offline Swahili-English-Swahili dictionary
